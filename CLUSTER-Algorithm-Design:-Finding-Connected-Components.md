@@ -1,3 +1,5 @@
+# Finding Connected Components
+
 In order to find the connected components in the graph, either Breadth First Search BFS of Depth First Search DFS can be exploited to report the connected components using a stack or a queue respectively. DFS was used in **CLUSTER** algorithm.
 
 ### Run time analysis:

@@ -1,3 +1,5 @@
+# Enumerating Maximal Cliques
+
 ## Introduction
 Generally, three main types of clique related problems appear in literature:
 1. **CLIQUE**, the decision problem of whether a graph has a clique of size at least k.
